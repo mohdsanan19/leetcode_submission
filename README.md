@@ -60,4 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/mohdsanan19/leetcode_submission/tree/master/1672-richest-customer-wealth) |
+## String
+|  |
+| ------- |
+| [2264-largest-3-same-digit-number-in-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/2264-largest-3-same-digit-number-in-string) |
 <!---LeetCode Topics End-->
