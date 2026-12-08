@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
+| [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mohdsanan19/leetcode_submission/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -42,12 +43,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
