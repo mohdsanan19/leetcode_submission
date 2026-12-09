@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohdsanan19/leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
@@ -37,12 +38,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohdsanan19/leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohdsanan19/leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
 |  |
