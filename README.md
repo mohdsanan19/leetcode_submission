@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/mohdsanan19/leetcode_submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohdsanan19/leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0485-max-consecutive-ones) |
@@ -92,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/mohdsanan19/leetcode_submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
