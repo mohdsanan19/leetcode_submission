@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
 |  |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0344-reverse-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0771-jewels-and-stones) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/2264-largest-3-same-digit-number-in-string) |
@@ -99,4 +101,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohdsanan19/leetcode_submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
