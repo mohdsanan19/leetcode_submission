@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/mohdsanan19/leetcode_submission/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/mohdsanan19/leetcode_submission/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohdsanan19/leetcode_submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0136-single-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [1672-richest-customer-wealth](https://github.com/mohdsanan19/leetcode_submission/tree/master/1672-richest-customer-wealth) |
 ## String
 |  |
