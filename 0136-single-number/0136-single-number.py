@@ -1,12 +1,18 @@
 class Solution(object):
     def singleNumber(self, nums):
-        
-        hash_map = {}
-
+        res = 0
         for i in nums:
-            hash_map[i] = hash_map.get(i,0)+1
+            res ^= i 
+        return res
 
-        for i in list(hash_map.keys()):
-            if hash_map[i] == 1:
-                return i 
+
+        
+        # hash_map = {}
+
+        # for i in nums:
+        #     hash_map[i] = hash_map.get(i,0)+1
+
+        # for i in list(hash_map.keys()):
+        #     if hash_map[i] == 1:
+        #         return i 
         
