@@ -1,9 +1,19 @@
 class Solution(object):
     def singleNumber(self, nums):
-        res = 0
+        hash_set = set()
         for i in nums:
-            res ^= i 
-        return res
+            if i in hash_set:
+                hash_set.remove(i)
+                continue
+            hash_set.add(i)
+        return list(hash_set)[0]
+
+
+
+        # res = 0
+        # for i in nums:
+        #     res ^= i 
+        # return res
 
 
         
