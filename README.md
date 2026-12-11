@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/mohdsanan19/leetcode_submission/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0485-max-consecutive-ones) |
+| [0643-maximum-average-subarray-i](https://github.com/mohdsanan19/leetcode_submission/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mohdsanan19/leetcode_submission/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -127,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0387-first-unique-character-in-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/mohdsanan19/leetcode_submission/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
