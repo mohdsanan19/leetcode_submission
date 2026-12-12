@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mohdsanan19/leetcode_submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/mohdsanan19/leetcode_submission/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohdsanan19/leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/mohdsanan19/leetcode_submission/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/mohdsanan19/leetcode_submission/tree/master/1004-max-consecutive-ones-iii) |
@@ -143,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/mohdsanan19/leetcode_submission/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/mohdsanan19/leetcode_submission/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/mohdsanan19/leetcode_submission/tree/master/1004-max-consecutive-ones-iii) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
