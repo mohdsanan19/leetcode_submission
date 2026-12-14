@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/mohdsanan19/leetcode_submission/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/mohdsanan19/leetcode_submission/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mohdsanan19/leetcode_submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/mohdsanan19/leetcode_submission/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/mohdsanan19/leetcode_submission/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
