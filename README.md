@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
+| [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mohdsanan19/leetcode_submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2235-add-two-integers](https://github.com/mohdsanan19/leetcode_submission/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/mohdsanan19/leetcode_submission/tree/master/2469-convert-the-temperature) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohdsanan19/leetcode_submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -160,4 +162,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/mohdsanan19/leetcode_submission/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/mohdsanan19/leetcode_submission/tree/master/0374-guess-number-higher-or-lower) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
