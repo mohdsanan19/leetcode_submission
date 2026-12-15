@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mohdsanan19/leetcode_submission/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0022-generate-parentheses](https://github.com/mohdsanan19/leetcode_submission/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/mohdsanan19/leetcode_submission/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0344-reverse-string) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/mohdsanan19/leetcode_submission/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohdsanan19/leetcode_submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/mohdsanan19/leetcode_submission/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/mohdsanan19/leetcode_submission/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/mohdsanan19/leetcode_submission/tree/master/0078-subsets) |
 ## Divide and Conquer
@@ -211,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/mohdsanan19/leetcode_submission/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
