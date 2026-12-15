@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
+| [0876-middle-of-the-linked-list](https://github.com/mohdsanan19/leetcode_submission/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
 |  |
@@ -218,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mohdsanan19/leetcode_submission/tree/master/0022-generate-parentheses) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/mohdsanan19/leetcode_submission/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
