@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/mohdsanan19/leetcode_submission/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mohdsanan19/leetcode_submission/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mohdsanan19/leetcode_submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0136-single-number) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/mohdsanan19/leetcode_submission/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/mohdsanan19/leetcode_submission/tree/master/0231-power-of-two) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
@@ -180,4 +182,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/mohdsanan19/leetcode_submission/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/mohdsanan19/leetcode_submission/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
