@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/mohdsanan19/leetcode_submission/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/mohdsanan19/leetcode_submission/tree/master/0704-binary-search) |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/mohdsanan19/leetcode_submission/tree/master/1004-max-consecutive-ones-iii) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mohdsanan19/leetcode_submission/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Hash Table
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0387-first-unique-character-in-a-string) |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Prefix Sum
 |  |
@@ -183,4 +186,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/mohdsanan19/leetcode_submission/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/mohdsanan19/leetcode_submission/tree/master/0078-subsets) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
