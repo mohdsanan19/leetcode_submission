@@ -223,4 +223,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/mohdsanan19/leetcode_submission/tree/master/0876-middle-of-the-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/mohdsanan19/leetcode_submission/tree/master/0155-min-stack) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/mohdsanan19/leetcode_submission/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
