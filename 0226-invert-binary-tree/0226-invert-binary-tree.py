@@ -8,8 +8,7 @@ class Solution(object):
     def invertTree(self, root):
         if root is None:
             return root 
-        if root.left is None and root.right is None:
-            return root 
+     
         
         root.left , root.right = root.right , root.left 
         self.invertTree(root.left)
