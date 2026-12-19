@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/mohdsanan19/leetcode_submission/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/mohdsanan19/leetcode_submission/tree/master/1004-max-consecutive-ones-iii) |
+| [1046-last-stone-weight](https://github.com/mohdsanan19/leetcode_submission/tree/master/1046-last-stone-weight) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mohdsanan19/leetcode_submission/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/mohdsanan19/leetcode_submission/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/mohdsanan19/leetcode_submission/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
