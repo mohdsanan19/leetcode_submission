@@ -289,4 +289,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/mohdsanan19/leetcode_submission/tree/master/0703-kth-largest-element-in-a-stream) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/mohdsanan19/leetcode_submission/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
