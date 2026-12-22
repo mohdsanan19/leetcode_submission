@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mohdsanan19/leetcode_submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/mohdsanan19/leetcode_submission/tree/master/0238-product-of-array-except-self) |
+| [0455-assign-cookies](https://github.com/mohdsanan19/leetcode_submission/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/mohdsanan19/leetcode_submission/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/mohdsanan19/leetcode_submission/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/mohdsanan19/leetcode_submission/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mohdsanan19/leetcode_submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/mohdsanan19/leetcode_submission/tree/master/0217-contains-duplicate) |
+| [0455-assign-cookies](https://github.com/mohdsanan19/leetcode_submission/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mohdsanan19/leetcode_submission/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/mohdsanan19/leetcode_submission/tree/master/0455-assign-cookies) |
 ## Queue
 |  |
 | ------- |
@@ -293,4 +297,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/mohdsanan19/leetcode_submission/tree/master/1791-find-center-of-star-graph) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/mohdsanan19/leetcode_submission/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
