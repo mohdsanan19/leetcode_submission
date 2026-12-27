@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/mohdsanan19/leetcode_submission/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/mohdsanan19/leetcode_submission/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/mohdsanan19/leetcode_submission/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/mohdsanan19/leetcode_submission/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
@@ -303,4 +305,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/mohdsanan19/leetcode_submission/tree/master/0455-assign-cookies) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/mohdsanan19/leetcode_submission/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
