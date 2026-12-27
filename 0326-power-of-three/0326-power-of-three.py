@@ -6,6 +6,9 @@ class Solution(object):
         """
         if n == 1:
             return True
-        if n%3 != 0 or n <=0:
-            return False
-        return self.isPowerOfThree(n/3)
+        else:
+            if n % 3 == 1 or n <=0:
+                return False
+            while n != 1 and n % 3 == 0:
+                n = n // 3
+        return n == 1
