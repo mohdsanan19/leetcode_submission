@@ -1,14 +1,14 @@
 class Solution(object):
     def mySqrt(self, x):
-        l = 0 
-        r = x
-        while l<=r:
-            m = (l+r) // 2 
 
-            if m*m == x:    return m 
-            elif m*m  < x:    l = m+1 
-            else: r = m-1 
-        return r
-
-        
-        
+        start = 0
+        end = x
+        while start <= end:
+            mid = (start + end)//2
+            if mid * mid == x:
+                return mid
+            elif mid * mid < x:
+                start = mid+1
+            else:
+                end = mid-1
+        return end
