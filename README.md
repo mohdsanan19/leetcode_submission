@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/mohdsanan19/leetcode_submission/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/mohdsanan19/leetcode_submission/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/mohdsanan19/leetcode_submission/tree/master/0231-power-of-two) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/mohdsanan19/leetcode_submission/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/mohdsanan19/leetcode_submission/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/mohdsanan19/leetcode_submission/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0345-reverse-vowels-of-a-string) |
