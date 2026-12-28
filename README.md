@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/mohdsanan19/leetcode_submission/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/mohdsanan19/leetcode_submission/tree/master/0069-sqrtx) |
+| [0172-factorial-trailing-zeroes](https://github.com/mohdsanan19/leetcode_submission/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/mohdsanan19/leetcode_submission/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mohdsanan19/leetcode_submission/tree/master/0258-add-digits) |
