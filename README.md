@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/mohdsanan19/leetcode_submission/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/mohdsanan19/leetcode_submission/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/mohdsanan19/leetcode_submission/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/mohdsanan19/leetcode_submission/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mohdsanan19/leetcode_submission/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mohdsanan19/leetcode_submission/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/mohdsanan19/leetcode_submission/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/mohdsanan19/leetcode_submission/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/mohdsanan19/leetcode_submission/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/mohdsanan19/leetcode_submission/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/mohdsanan19/leetcode_submission/tree/master/0415-add-strings) |
 | [0771-jewels-and-stones](https://github.com/mohdsanan19/leetcode_submission/tree/master/0771-jewels-and-stones) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/mohdsanan19/leetcode_submission/tree/master/2264-largest-3-same-digit-number-in-string) |
 ## Floyd's Cycle Finding Algorithm
