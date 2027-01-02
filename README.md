@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/mohdsanan19/leetcode_submission/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/mohdsanan19/leetcode_submission/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/mohdsanan19/leetcode_submission/tree/master/0704-binary-search) |
+| [0766-toeplitz-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/mohdsanan19/leetcode_submission/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/mohdsanan19/leetcode_submission/tree/master/0912-sort-an-array) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0054-spiral-matrix) |
+| [0766-toeplitz-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/mohdsanan19/leetcode_submission/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/0867-transpose-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/mohdsanan19/leetcode_submission/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
